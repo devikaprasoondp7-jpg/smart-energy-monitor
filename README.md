@@ -1,4 +1,4 @@
-# ⚡ Smart Energy Monitor
+# Smart Energy Monitor
 
 ### Household Electricity Forecasting and Anomaly Detection Using Machine Learning
 
